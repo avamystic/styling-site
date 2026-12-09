@@ -135,7 +135,7 @@ const TESTIMONIALS = [
   // Autoplay — disabled when user prefers reduced motion or only one entry
   function startTimer() {
     if (reduceMotion || entries.length <= 1) return;
-    timer = setInterval(() => goTo(current + 1), 7000);
+    timer = setInterval(() => goTo(current + 1), 15000);
   }
 
   function resetTimer() { clearInterval(timer); startTimer(); }
