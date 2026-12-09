@@ -2,10 +2,7 @@
    ANNOUNCEMENT BAR
    Text and link are set here; set to null to disable entirely.
    ============================================ */
-const ANNOUNCEMENT = {
-  text: 'The Fall Update: limited spots through 10/31. Learn more.',
-  href: '/fall-update',
-};
+const ANNOUNCEMENT = null;
 
 /* ============================================
    TESTIMONIALS
@@ -24,10 +21,16 @@ const ANNOUNCEMENT = {
 */
 const TESTIMONIALS = [
   {
-    quote: 'Placeholder: this space is reserved for Corey\'s words.',
+    quote: 'Before working together, I really lacked confidence in my personal style. Even with the clothes I already owned, I struggled to put outfits together and often felt defeated by my wardrobe. Getting dressed had become something stressful rather than something fun. Working with you completely shifted that. You helped me see my wardrobe in a new light, recognize what I already had, understand what pieces might be missing, and most importantly, trust my own ability to put outfits together. You\'ve brought a sense of play, creativity, and excitement back into getting dressed. What surprised me most was how much more than styling the experience was. You were incredibly thoughtful and supportive in navigating the insecurities that came up throughout the process. I remember starting one session feeling completely defeated and ending it feeling genuinely excited and inspired. That transformation alone was incredible.',
+    name:   'Amanda S.',
+    detail: 'Artist',
+    placeholder: false,
+  },
+  {
+    quote: 'Ava is a master stylist and an intuitive at blossoming the magic of who you are through your appearance and expression. Anyone you meet sees you before they get to know you. How you dress is who you attract. Ava helps you attract the people, communities, and projects that will light your heart on fire. Could not recommend a higher impact service in personal brand development!',
     name:   'Corey H.',
-    detail: 'CEO to Musician, Global',
-    placeholder: true,
+    detail: 'Entrepreneur and Musician',
+    placeholder: false,
   },
   {
     quote: 'Placeholder: this space is reserved for Sue\'s words.',
