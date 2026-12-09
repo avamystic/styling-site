@@ -32,24 +32,6 @@ const TESTIMONIALS = [
     detail: 'Entrepreneur and Musician',
     placeholder: false,
   },
-  {
-    quote: 'Placeholder: this space is reserved for Sue\'s words.',
-    name:   'Sue Z.',
-    detail: 'General Counsel, NYC',
-    placeholder: true,
-  },
-  {
-    quote: 'Placeholder: this space is reserved for Kareem\'s words.',
-    name:   'Kareem A.',
-    detail: 'CEO, NYC',
-    placeholder: true,
-  },
-  {
-    quote: 'Placeholder: this space is reserved for Katie\'s words.',
-    name:   'Katie G.',
-    detail: 'Professor, NYC',
-    placeholder: true,
-  },
 ];
 
 (function initTestimonials() {
